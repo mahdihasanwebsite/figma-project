@@ -1,0 +1,147 @@
+@media(max-width:575.98px){
+
+    .navbar-toggler:focus {
+   
+     box-shadow: none;
+}
+
+.nav-item a {
+    padding-left: 115px;
+    
+}
+
+.botton a {
+    margin-left: 100px;
+    
+}
+
+#weare {
+    margin-top: 30px;
+     padding-top: 70px;
+    padding-bottom: 110px;
+}
+
+   
+
+
+.margin-left h1 {
+    font-size: 32px;
+    line-height: 50px;
+}
+
+.margin-left p {
+    font-size: 12px;
+    line-height: 23px;
+    padding-right: 0; 
+    padding-bottom: 0;
+}
+.margin-left a {
+    font-size: 14px;
+    padding: 7px 16px;
+}
+.margin-rigte {
+    margin-top: 15px;
+}
+
+.service h3 {
+    font-size: 35px;
+}
+
+
+.service p {
+   
+    font-size: 12px;
+    line-height: 22px;
+   
+}
+
+.service h3 {
+    font-size: 25px;
+}
+.service p {
+    font-size: 12px;
+    line-height: 17px;
+}
+
+.about h2 {
+   
+    font-size: 28px;
+   
+}
+
+.about p {
+    font-size: 14px;
+    line-height: 22px;
+     padding-right: 0; 
+}
+
+.member img {
+    margin-bottom: 100px;
+}
+.thre p {
+   
+    padding: 0 0; 
+    padding-bottom: 20px;
+}
+
+.busines {
+  
+    padding: 0px 0px 0px 0px; 
+}
+
+#last-main {
+     padding: 50px 0px; 
+    background-color: rgba(52, 180, 187, 0.425);
+}
+
+.last img {
+    width: 85px;
+}
+
+.last p {
+    font-size: 15px;
+    line-height: 22px;
+    padding-right: 0px; 
+}
+
+.company h4 {
+    font-size: 18px;
+    padding-top: 25px;
+}
+
+.last i {
+    width: 37px;
+    height: 37px;
+    line-height: 37px;
+}
+
+.company p {
+    font-size: 15px;
+    line-height: 20px;
+    padding-right: 0px; 
+}
+
+.mahid p {
+    
+    font-size: 13px;
+    line-height: 22px;
+   
+    padding-right: 0px; */
+}
+
+.mahid {
+    padding: 70px 40px 40px 40px;
+     width: 370px; 
+    height: 420px; 
+    background-color: #e0dfdd7a;
+    margin-bottom: 140px;
+    padding-top: 48px;
+    padding-left: 48px;
+}
+
+
+
+
+
+
+}

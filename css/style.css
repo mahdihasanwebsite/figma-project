@@ -1,0 +1,437 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul, ol {
+    list-style-type: none;
+}
+
+.navbar {
+    margin-top: 20px;
+}
+
+.nav-item a {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #181818;
+    
+}
+
+.nav-item a:hover {
+    color: #0400ff;
+}
+
+.nav-item {
+    padding-left: 30px;
+}
+
+.botton a {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #f5f3f3;
+    background-color: #5956E8;
+    padding: 10px 24px;
+    border-radius: 10px;
+    
+}
+
+#weare {
+    background-color: #5956E8;
+    padding-top: 230px;
+    padding-bottom: 190px;
+}
+.margin-left {
+    padding-bottom: 20px;
+} 
+
+.margin-left h1 {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 65px;
+    line-height: 80px;
+    color: #ffff;
+    padding-bottom: 7px;
+}
+.margin-left p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #ffff;
+    padding-right: 100px;
+    padding-bottom: 30px;
+    
+}
+.margin-left a {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: #5956E8;
+   background-color: #f5f3f3;
+   padding: 10px 22px;
+   border-radius: 10px;
+   
+
+}
+
+.margin-rigte {
+    margin-top: -60px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.service  {
+   text-align: center;
+   padding: 0 60px;
+   padding-top: 90px;
+   padding-bottom: 20px;
+
+}
+
+.service h3 {
+     font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #181818;
+}
+.service p {
+     font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #181818;
+}
+
+.box {
+    background-color: #dad5d533;
+    padding: 63px  48px 63px 48px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.box i {
+    border: 1px solid rgb(17, 0, 255);
+    font-size: 45px;
+    padding: 10px 71px;
+    padding-left: 15px;
+    border-radius: 10px;
+    color: #5956E8;
+    
+}
+
+.box:hover i {
+    background-color: #5956E8;
+    color: #f5f3f3;
+}
+
+.box h4 {
+       font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 25px;
+    color: #181818;
+    padding-top: 25px;
+}
+.box p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #181818;
+    padding-right: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.graphic {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.upor {
+    position: absolute;
+    top: 180px;
+    left: 20px;
+    background-color: #5956E8;
+    padding: 21px 43px;
+    color: #ffffff;
+    opacity: 0;
+    
+}
+
+.upor h3{
+ font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 27px;
+
+}
+.upor p {
+ font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+
+}
+
+.graphic:hover .upor {
+    opacity: 1;
+    background-color: #5956E8;
+
+}
+
+
+
+
+
+.member img {
+    margin-bottom: 142px;
+    
+}
+
+
+.about h2 {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #181818;
+}
+.about p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #181818;
+    padding-right: 100px;
+    padding-bottom: 30px;
+}
+
+
+.mahid {
+     
+    padding: 48px 0px 0px 48px;
+    background-color: rgb(236, 230, 230);
+   
+    
+}
+
+.mahid h3 {
+     font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 27px;
+    color: #181818;
+}
+.mahid p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #181818;
+    padding-right: 79px;
+   
+    
+   
+}
+
+.mahid i {
+    color: #FBBF25;
+    padding-bottom: 20px;
+}
+
+.mahid img {
+    display: block;
+    margin-bottom: 20px;
+   
+}
+
+.mahid span i {
+    width: 98%;
+    color: #ffffffea;
+    font-size: 70px;
+    margin-left: 120px;
+   margin-top: -40px; 
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.thre p {
+    text-align: center;
+    padding: 0 70px;
+    padding-bottom: 50px;
+}
+
+
+.busines {
+   margin-bottom: 175px;
+    background-color: #e3e3e3;
+    padding: 17px 0 30px 42px;
+}
+
+.busines span i {
+    /* padding-left: 20px; */
+}
+.busines p {
+    padding-left: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #5D5D5D;
+    padding-top: 10px;
+    
+}
+
+.busines p i {
+    font-size: 20px;
+    color: #8a8686;
+}
+
+.busines .ok {
+    margin-left: 30px;
+}
+
+.busines h3 {
+     font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #181818;
+    padding-right: 145px;
+    padding-left: 20px;
+}
+.busines .ok2 {
+     font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #181818;
+    color: #5D5D5D;
+    padding-right: 85px;
+}
+
+.busines a {
+     font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: #5956E8;
+    padding-left: 20px;
+    
+}
+
+
+
+#last-main {
+    padding: 100px 370px;
+     background-color: rgba(52, 180, 187, 0.425);
+}
+
+.last {
+   
+    
+}
+
+.last p {
+     font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #5D5D5D;
+    padding-right: 55px;
+    padding-top: 10px;
+}
+
+.last i {
+    width: 42px;
+    height: 42px;
+    background-color: #e3e3e3;
+    line-height: 42px;
+    border-radius: 50%;
+    color: #33CCFF;
+    margin-left: 10px;
+}
+
+.last span i {
+    color: #5956E8;
+}
+
+
+
+
+.company h4 {
+      font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #181818;
+}
+.company p {
+      font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 35px;
+    color: #5D5D5D;
+    padding-right: 70px;
+}
+
+.contact h4 {
+      font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #181818;
+}
+
+.contact p {
+      font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #5D5D5D;
+    
+}
